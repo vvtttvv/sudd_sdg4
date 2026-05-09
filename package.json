@@ -1,0 +1,11 @@
+{
+  "name": "sudd-attendance-logger",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Serial logger for attendance CSV output",
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "@serialport/parser-readline": "^11.0.1",
+    "serialport": "^11.0.1"
+  }
+}

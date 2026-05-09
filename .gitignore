@@ -1,0 +1,14 @@
+.pio/
+.vscode/
+build/
+.cache/
+.idea/
+*.code-workspace
+node_modules/
+*.csv
+*.log
+.DS_Store
+Thumbs.db
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

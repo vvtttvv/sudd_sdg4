@@ -1,0 +1,9 @@
+Serial Number,RFID Card Number,Roll Number,First Name,Last Name,Role,Group,Time In,Time Out,Status
+1,01020304,HST-01,Harsh,Vardhan,Student,HST-3A,12:55:52,-,STUDENT ENTERED
+2,aabbccdd,HST-02,Viraj,Patel,Student,HST-3A,12:55:55,-,STUDENT ENTERED
+3,01020304,HST-01,Harsh,Vardhan,Student,HST-3A,12:55:52,12:55:58,STUDENT EXITED
+4,aabbccdd,HST-02,Viraj,Patel,Student,HST-3A,12:55:55,12:56:01,STUDENT EXITED
+5,01020304,HST-01,Harsh,Vardhan,Student,HST-3A,12:56:02,-,STUDENT ENTERED
+6,55667788,HST-03,Vaayu,Singh,Student,HST-3A,12:56:05,-,STUDENT ENTERED
+7,55667788,HST-03,Vaayu,Singh,Student,HST-3A,12:56:05,12:56:07,STUDENT EXITED
+8,01020304,HST-01,Harsh,Vardhan,Student,HST-3A,12:56:02,12:56:09,STUDENT EXITED
